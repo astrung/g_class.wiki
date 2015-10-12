@@ -21,5 +21,7 @@
 * Lesson page:IT語彙の授業
 * Forum:ITについてコミュニケーション
 * Test page:自分の知識をテストします
+
 ### データベース定義
+
 [データベース定義 link](https://github.com/astrung/g_class/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
